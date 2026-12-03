@@ -1,0 +1,1 @@
+# AI_for_predictive_maintenance_applications
