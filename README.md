@@ -35,7 +35,7 @@ OSF (overstrain failure): tool wear × torque exceeds 11,000 minNm for L, 12,000
 RNF (random failure): each row has a 0.1% chance of failing regardless of its readings.
 ***NOTE*** : Machine failure is the OR logical operatior of the five failure-mode columns, so those columns are excluded from the features. UDI and Product ID are identifiers and are also eliminated. All scaling, resampling, and other preprocessing is fit after the train/test split (inside cross-validation folds).
 
-# Repository Structure *DRAFT*
+# Repository Structure (Draft)
 .
 ├── README.md
 ├── requirements.txt
@@ -54,5 +54,13 @@ cd AI_for_machine_failure
 python -m venv .venv && source .venv\Scripts\activate
 pip install -r requirements.txt
 
+# Limitations
+This dataset is synthetic, and its failure rules are simple and deterministic, so performance may not reflect real machines. Random failures (RNF) are noisy and stochastic by construction; thus they cannot be predicted. Rows are treated as independent, however real machines have time-ordered histories.
+
+
+# Refrences
+S. Matzka, "Explainable Artificial Intelligence for Predictive Maintenance Applications," 2020 Third International Conference on Artificial Intelligence for Industries (AI4I), 2020, pp. 69-74. doi: 10.1109/AI4I49448.2020.00023
+AI4I 2020 Predictive Maintenance Dataset. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C
+
 # AI Use
-Claude by Anthropic is used for planning project structure, troubleshooting and debugging
+Claude by Anthropic is used for planning project structure, troubleshooting and debugging.
