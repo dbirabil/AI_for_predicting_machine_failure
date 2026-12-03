@@ -41,9 +41,9 @@ RNF (random failure): each row has a 0.1% chance of failing regardless of its re
 ├── requirements.txt
 ├── data/                 # raw data or download script
 ├── notebooks/
-│   ├── 01_eda.ipynb
-│   ├── 02_baseline_and_models.ipynb
-│   └── 03_results.ipynb
+│   ├── machine_failure.ipynb
+│   ├── machine_baseline_and_models.ipynb
+│   └── results.ipynb
 ├── src/                  # reusable code (loading, features, evaluation)
 ├── figures/              # saved plots used in the presentation
 └── results/              # metrics tables, saved outputs
