@@ -46,7 +46,7 @@ RNF (random failure): each row has a 0.1% chance of failing regardless of its re
 │   └── results.ipynb
 ├── src/                  # reusable code (loading, features, evaluation)
 ├── figures/              # saved plots used in the presentation
-└── results/              # metrics tables, saved outputs
+└── results/              # metrics tables, saved output(s)
 
 # Setup
 git clone https://github.com/dbirabil/AI_for_machine_failure.git
