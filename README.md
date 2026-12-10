@@ -43,7 +43,6 @@ RNF (random failure): each row has a 0.1% chance of failing regardless of its re
 ├── notebooks/
 │   ├── machine_failure.ipynb
 │   ├── machine_baseline_and_models.ipynb
-│   └── results.ipynb
 ├── src/                  # reusable code (loading, features, evaluation)
 ├── figures/              # saved plots used in the presentation
 └── results/              # metrics tables, saved output(s)
